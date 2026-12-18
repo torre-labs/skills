@@ -1,6 +1,6 @@
 ---
 name: using-torre-recruiting-skills
-description: Use when someone wants to recruit or job-search with Torre through its MCP server (find candidates, post a job, screen applicants, message applicants, sponsor a job, report on hiring, or find matching jobs) and you need to check the connection and pick the right Torre recruiting skill.
+description: Use when someone wants to recruit or job-search with Torre through its MCP server (find candidates, post a job, screen applicants, message applicants, reach more candidates with Torre Reach or Torre ReachMax, report on hiring, or find matching jobs) and you need to check the connection and pick the right Torre recruiting skill.
 ---
 
 # Using Torre Recruiting Skills
@@ -27,7 +27,7 @@ If tools exist but return 401, ask the user to reconnect through their client's 
 | Create, fix or publish a job post | `torre-publish-job` |
 | Review applicants, rule people out, move them between stages | `torre-screen-applicants` |
 | Read or answer messages from applicants | `torre-message-applicants` |
-| Reach more candidates by sponsoring a job | `torre-sponsor-job` |
+| Reach more candidates with Torre Reach or Torre ReachMax | `torre-reach` |
 | A status report across open jobs | `torre-hiring-pipeline-report` |
 | Jobs that fit them as a job seeker | `torre-find-matching-jobs` |
 | Import jobs from external pages or boards | `using-torre-agent-skills` (job publishing group) |
@@ -36,7 +36,7 @@ If the request covers several of these, start with the earliest step in the hiri
 
 ## Rules for every Torre recruiting skill
 
-- Connecting is not approval. Publishing, messaging, moving or ruling out applicants, and anything that spends credits need the user's explicit go-ahead in the conversation, for that specific action.
+- Connecting is not approval. Publishing, messaging, moving or ruling out applicants, and anything that spends from the balance need the user's explicit go-ahead in the conversation, for that specific action.
 - Never retry a write automatically after a timeout or unclear result. Read the record again first; the write may already be saved.
 - Read `isError` and `status` in each tool result before treating it as success.
 - Search results are contact-free public profiles. Do not look up contact details elsewhere.
