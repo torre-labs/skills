@@ -35,7 +35,7 @@ The current group includes:
 
 ## Skill Group: Recruiting
 
-The recruiting skills let an AI agent hire and job-search on Torre through the Torre MCP server: align a job and find candidates, publish openings, screen and message applicants, sponsor a job, report on the pipeline, and find matching jobs. Every skill asks before it publishes, messages, moves an applicant or spends credits.
+The recruiting skills let an AI agent hire and job-search on Torre through the Torre MCP server: align a job and find candidates, publish openings, screen and message applicants, reach more candidates with Torre Reach or Torre ReachMax, report on the pipeline, and find matching jobs. Every skill asks before it publishes, messages, moves an applicant or spends from the balance.
 
 | Skill | What it does | Try saying |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ The recruiting skills let an AI agent hire and job-search on Torre through the T
 | `torre-publish-job` | Turns a job description into a complete opening and publishes it after approval. | "Here's our job description. Create the opening, tell me what's missing, and publish it." |
 | `torre-screen-applicants` | Screens applicants against your must-haves and records approved decisions and stage moves. | "Screen applicants for my Product Designer role. Must-haves: Figma, B2B SaaS." |
 | `torre-message-applicants` | Reads applicant conversations and sends replies you approve. | "Did anyone reply about the Data Engineer role? Draft answers." |
-| `torre-sponsor-job` | Quotes Torre Reach sponsorship and activates it only after you approve the amount. | "How much would it cost to boost this opening for a week?" |
+| `torre-reach` | Quotes Torre Reach (more visibility on Torre) or Torre ReachMax (promotion beyond Torre on social media and job boards) and activates it only after you approve the amount. | "How much would it cost to boost this opening for a week?" |
 | `torre-hiring-pipeline-report` | A read-only weekly report across your open jobs. | "Give me this week's hiring pipeline report." |
 | `torre-find-matching-jobs` | Jobs that fit a job seeker's profile, with match reasons. | "Find remote jobs that fit my profile and explain why the top one matches." |
 
@@ -70,7 +70,7 @@ skills/
 ├── torre-publish-job/
 ├── torre-screen-applicants/
 ├── torre-message-applicants/
-├── torre-sponsor-job/
+├── torre-reach/
 ├── torre-hiring-pipeline-report/
 └── torre-find-matching-jobs/
 ```

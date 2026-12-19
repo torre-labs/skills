@@ -52,4 +52,4 @@ Offer more pages, refined criteria, or, if the person has applied, `torre-messag
 - Never message, invite or contact a candidate from this skill.
 - Do not guess or look up contact details elsewhere.
 - Do not judge candidates on protected characteristics or infer them from names or photos.
-- If something costs credits (for example sponsoring the job), switch to `torre-sponsor-job`.
+- If something spends from the balance (for example Torre Reach or Torre ReachMax), switch to `torre-reach`.

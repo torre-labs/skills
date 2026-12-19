@@ -1,19 +1,19 @@
 ---
-name: torre-sponsor-job
-description: Use when a recruiter wants more candidates for a Torre opening by sponsoring it, asks what boosting or promoting a job would cost, or wants to change or stop an active sponsorship.
+name: torre-reach
+description: Use when a recruiter wants more candidates for a Torre opening with Torre Reach (more visibility on Torre) or Torre ReachMax (promotion beyond Torre on social media and job boards), asks what either would cost, or wants to change or stop an active Torre Reach or Torre ReachMax campaign.
 ---
 
-# Torre Sponsor Job
+# Torre Reach and ReachMax
 
 ## Overview
 
-Torre Reach sponsors an opening on Torre (`torre-reach-internal`). Torre ReachMax distributes it beyond Torre (`torre-reach-external`). Both spend credits. Quotes are read-only and free; activation needs the user's explicit approval of the quoted amount.
+Torre Reach gives an opening more visibility on Torre (`torre-reach-internal`). Torre ReachMax promotes it beyond Torre on social media and job boards (`torre-reach-external`). Both spend from the account balance. Quotes are read-only and free; activation needs the user's explicit approval of the quoted amount.
 
 ## When to Use
 
 - "How much would it cost to boost this opening for a week?"
-- "Sponsor my job, budget 200 dollars."
-- "Stop the sponsorship on the Designer role."
+- "Promote my job beyond Torre with Torre ReachMax, budget 200 dollars."
+- "Stop the Torre Reach campaign on the Designer role."
 
 ## Workflow
 
@@ -23,7 +23,7 @@ Call `getOpening` and confirm it is published, or will be. Call `listAttractionO
 
 ### 2. Quote
 
-Call `getReachQuote` with the explicit `services` the user chose. A quote does not publish, reserve funds or activate anything. Requote if the selection changes. Call `getBalance` to show whether the account has enough credits.
+Call `getReachQuote` with the explicit `services` the user chose. A quote does not publish, reserve funds or activate anything. Requote if the selection changes. Call `getBalance` to show whether the account has enough balance.
 
 ### 3. Ask for approval
 
