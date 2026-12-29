@@ -1,4 +1,4 @@
 interface:
-  display_name: "Torre Reach and ReachMax"
-  short_description: "Quote Torre Reach or Torre ReachMax for an opening, activate only on approval"
-  default_prompt: "Use $torre-reach to quote Torre Reach or Torre ReachMax for my opening and wait for my approval before spending anything."
+  display_name: "Paid candidate attraction services"
+  short_description: "Quote a paid candidate attraction service for an opening, activate only on approval"
+  default_prompt: "Use $torre-reach to quote a paid candidate attraction service for my opening and wait for my approval before spending anything."

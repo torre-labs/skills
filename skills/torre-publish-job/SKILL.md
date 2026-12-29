@@ -52,4 +52,4 @@ Call `getOpening` to confirm `published: true`, then give the public job link. A
 - Keep the company's voice; tidy the text, don't rewrite it.
 - No age, gender or nationality requirements unless legally required for the role.
 - If a create call fails or times out, check for a saved draft before creating another.
-- Publishing does not activate Torre Reach or Torre ReachMax. Use `torre-reach` for that.
+- Publishing does not activate a paid candidate attraction service. Use `torre-reach` for that, also when publishing answers that the job needs one.
