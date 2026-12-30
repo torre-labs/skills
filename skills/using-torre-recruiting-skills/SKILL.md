@@ -1,6 +1,6 @@
 ---
 name: using-torre-recruiting-skills
-description: Use when someone wants to recruit or job-search with Torre through its MCP server (find candidates, post a job, screen applicants, message applicants, reach more candidates with Torre Reach or Torre ReachMax, report on hiring, or find matching jobs) and you need to check the connection and pick the right Torre recruiting skill.
+description: Use when someone wants to recruit or job-search with Torre through its MCP server (find candidates, post a job, screen applicants, message applicants, attract more candidates with a paid service, report on hiring, or find matching jobs) and you need to check the connection and pick the right Torre recruiting skill.
 ---
 
 # Using Torre Recruiting Skills
@@ -27,7 +27,7 @@ If tools exist but return 401, ask the user to reconnect through their client's 
 | Create, fix or publish a job post | `torre-publish-job` |
 | Review applicants, rule people out, move them between stages | `torre-screen-applicants` |
 | Read or answer messages from applicants | `torre-message-applicants` |
-| Reach more candidates with Torre Reach or Torre ReachMax | `torre-reach` |
+| Attract more candidates with a paid service | `torre-reach` |
 | A status report across open jobs | `torre-hiring-pipeline-report` |
 | Jobs that fit them as a job seeker | `torre-find-matching-jobs` |
 | Import jobs from external pages or boards | `using-torre-agent-skills` (job publishing group) |
